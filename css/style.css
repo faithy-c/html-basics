@@ -1,0 +1,38 @@
+body{
+    background-color: rgb(240, 235, 229);
+}
+ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: rgb(35, 231, 35);
+}
+li{
+    float: left;
+
+}
+li a{
+    padding: 20px;
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    color: white;
+
+}
+li a:hover
+{
+    background-color: black;
+
+}
+   
+table{
+    width: 75%;
+    border: collapse;
+    font-family: 'Times New Roman', Times, serif;
+}
+th, td{
+    border: 1px solid rgb(19, 11, 11);
+    padding: 15px;
+} 
+th

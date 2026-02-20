@@ -1,0 +1,13 @@
+*{
+    background-color: rgb(179, 15, 127);
+    color: rgb(25, 21, 248);
+    border: groove;
+    padding: 15px;
+    font-family: 'Times New Roman', Times, serif;
+}
+body{
+    background-color: rgb(20, 5, 34);
+}
+label{
+    color: rgb(140, 0, 255);
+}

@@ -1,0 +1,58 @@
+.fruits{
+    color: rgb(61, 16, 143);
+    border: 2px solid black;
+    background-color: rgb(219, 235, 235);
+    padding: 15px;
+    margin: 15px;
+    text-align: center;
+
+}
+.football{
+    color: rgb(17, 2, 26);
+    border: 2px solid black;
+    background-color: antiquewhite;
+    padding: 15px;
+    text-align: center;
+    margin: 15PX;
+    font-family: 'Times New Roman', Times, serif;
+}
+.Counties{
+    color:blueviolet ;
+    border: 2px solid black;
+    padding: 15px;
+    text-align: center;
+    margin:15px ;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: blanchedalmond;
+}
+#computers{
+    color: blanchedalmond;
+    border: 2px;
+    padding: 15px;
+    text-align: center;
+    margin: 15px;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: azure;
+
+}
+#Students{
+    background-color: darkgray;
+    color: rgb(98, 0, 255);
+    border: 2px solid black;
+    text-align: justify;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 15px;
+    padding: 15px;
+
+}
+table{
+    width: 75%;
+    border: collapse;
+
+
+}
+th,td{
+    border: 1px solid black;
+    padding: 15px;
+
+}
